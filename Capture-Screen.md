@@ -26,7 +26,7 @@ Any capture method can be associated with any of the three signal tags.
 
 # 📸 Capture Screen
 
-![ForgetMeNot AI Capture Screen](../assets/forgetmenot-capture-note.png)
+![ForgetMeNot AI Capture Screen](https://github.com/Poppenspel-Advies/forget-me-not-mobile-app-ai/blob/main/artifacts/forgetmenot-ai/assets/images/ForgetMeNotAI-ScreenShots/ForgetMeMot-CaptureScreenImageGeminiAnalysis-web.png)
 
 The Capture screen gives the user a direct interface for introducing contextual information into ForgetMeNot AI.
 
@@ -481,7 +481,7 @@ They demonstrate different **Capture / Analysis states**.
 
 ## Screenshot 1 — Note Before Gemini Analysis
 
-![ForgetMeNot AI — Capture Note Before Gemini Analysis](../assets/forgetmenot-capture-note.png)
+![ForgetMeNot AI — Capture Note Before Gemini Analysis](https://github.com/Poppenspel-Advies/forget-me-not-mobile-app-ai/blob/main/artifacts/forgetmenot-ai/assets/images/ForgetMeNotAI-ScreenShots/ForgetMeNot-CartureScreen_people1-web.png)
 
 This screenshot represents the user providing a **Note / Text signal before Gemini analysis**.
 
@@ -503,7 +503,7 @@ The information shown represents the user's original input.
 
 ## Screenshot 2 — Note With Gemini Analysis
 
-![ForgetMeNot AI — Capture Note With Gemini Analysis](../assets/forgetmenot-capture-note-gemini.png)
+![ForgetMeNot AI — Capture Note With Gemini Analysis](https://github.com/Poppenspel-Advies/forget-me-not-mobile-app-ai/blob/main/artifacts/forgetmenot-ai/assets/images/ForgetMeNotAI-ScreenShots/ForgetMenNot-AnalyseWithGimini%26storeinDB.png)
 
 This screenshot represents the same general Capture workflow after the signal has gone through **Gemini AI analysis**.
 
@@ -529,7 +529,7 @@ This is the key transition from **capture** to **intelligent memory**.
 
 ## Screenshot 3 — Image With Gemini Analysis
 
-![ForgetMeNot AI — Capture Image With Gemini Analysis](../assets/forgetmenot-capture-image-gemini.png)
+![ForgetMeNot AI — Capture Image With Gemini Analysis](https://github.com/Poppenspel-Advies/forget-me-not-mobile-app-ai/blob/main/artifacts/forgetmenot-ai/assets/images/ForgetMeNotAI-ScreenShots/ForgetMeMot-CaptureScreenImageGeminiAnalysis-web.png)
 
 This screenshot demonstrates an **image-based signal after Gemini analysis**.
 
