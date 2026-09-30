@@ -461,6 +461,12 @@ The Profile Wiki page contains **five representative screenshots** documenting t
 | **Screenshot 4** | 🗺️ Dynamic 3-day trip planner                                  |
 | **Screenshot 5** | 💬 Developer email/contact + 🚪 Sign Out                        |
 
+![alt](https://github.com/Poppenspel-Advies/forget-me-not-mobile-app-ai/blob/main/artifacts/forgetmenot-ai/assets/images/ForgetMeNotAI-ScreenShots/ForgetMeNot-ProfilePage1-web.png)
+![alt](https://github.com/Poppenspel-Advies/forget-me-not-mobile-app-ai/blob/main/artifacts/forgetmenot-ai/assets/images/ForgetMeNotAI-ScreenShots/ForgetMeNot-ProfilePage2-web.png)
+![alt](https://github.com/Poppenspel-Advies/forget-me-not-mobile-app-ai/blob/main/artifacts/forgetmenot-ai/assets/images/ForgetMeNotAI-ScreenShots/ForgetMeNot-ProfilePage3-web.png)
+![alt](https://github.com/Poppenspel-Advies/forget-me-not-mobile-app-ai/blob/main/artifacts/forgetmenot-ai/assets/images/ForgetMeNotAI-ScreenShots/ForgetMeNot-ProfilePage4-web.png)
+![alt](https://github.com/Poppenspel-Advies/forget-me-not-mobile-app-ai/blob/main/artifacts/forgetmenot-ai/assets/images/ForgetMeNotAI-ScreenShots/ForgetMeNot-ProfilePage5-web.png)
+
 ### Screenshot Assets
 
 ```text id="6i8h3k"
