@@ -20,7 +20,7 @@ ENVIRONMENT
 PREDICTIVE SIGNAL
      ↓
 ACTION
-</code></pre><p>For example:</p><blockquote><p><strong>Intent:</strong> Leave for an important trip</p></blockquote><p>The Home Screen can bring together relevant context such as timing, weather, transportation and previously captured information.</p><p>The Intent Anchor therefore acts as a contextual bridge between <strong>what the user wants to do</strong> and <strong>what may need attention before doing it</strong>.</p><hr><h1>🛡️ 5. Ripple Shield™</h1><h3><strong>Protection Against the Ripple</strong></h3><p>The <strong>Ripple Shield™</strong> is the Home Screen's visual predictive-protection component.</p> <p><img src="https://github.com/Poppenspel-Advies/forget-me-not-mobile-app-ai/blob/main/artifacts/forgetmenot-ai/assets/images/ForgetMeNotAI-ScreenShots/ForgetMeNot-RippleShield-web.png" alt="ForgetMeNot AI Intent Anchor"></p>  <p>Its concept is based on the relationship between a small overlooked signal and its potential downstream consequences.</p><pre><code class="language-text">             SIGNAL
+</code></pre><p>For example:</p><blockquote><p><strong>Intent:</strong> Leave for an important trip</p></blockquote><p>The Home Screen can bring together relevant context such as timing, weather, transportation and previously captured information.</p><p>The Intent Anchor therefore acts as a contextual bridge between <strong>what the user wants to do</strong> and <strong>what may need attention before doing it</strong>.</p><hr><h1>🛡️ 5. Ripple Shield™</h1><h3><strong>Protection Against the Ripple</strong></h3><p>The <strong>Ripple Shield™</strong> is the Home Screen's visual predictive-protection component.</p> <p><img src="https://github.com/Poppenspel-Advies/forget-me-not-mobile-app-ai/blob/main/artifacts/forgetmenot-ai/assets/images/ForgetMeNotAI-ScreenShots/ForgetMeNot-RippleShield-web.png" alt="ForgetMeNot AI Ripple Shield"></p>  <p>Its concept is based on the relationship between a small overlooked signal and its potential downstream consequences.</p><pre><code class="language-text">             SIGNAL
                 ●
               ╱ │ ╲
              ╱  │  ╲
@@ -35,14 +35,17 @@ ACTION
                │
                ↓
            PREVENTION
-</code></pre><p>The Ripple Shield provides a visual representation of the application's active contextual protection state.</p><p>The current application implementation includes a dedicated Ripple Shield component within the Home experience.</p><hr><h1>⚡ 6. Prevent Omission</h1><p>The Home Screen provides a direct pathway into the predictive omission experience.</p><h3><strong>Prevent Omission</strong></h3><p>This Home action allows the user to move from a detected signal into a deeper analysis of the potential omission.</p><p>The concept is:</p><pre><code class="language-text">SIGNAL DETECTED
+</code></pre><p>The Ripple Shield provides a visual representation of the application's active contextual protection state.</p><p>The current application implementation includes a dedicated Ripple Shield component within the Home experience.</p><hr><h1>⚡ 6. Prevent Omission</h1><p>The Home Screen provides a direct pathway into the predictive omission experience.</p><h3><strong>Prevent Omission</strong></h3><p>This Home action allows the user to move from a detected signal into a deeper analysis of the potential omission.</p> <p><img src="https://github.com/Poppenspel-Advies/forget-me-not-mobile-app-ai/blob/main/artifacts/forgetmenot-ai/assets/images/ForgetMeNotAI-ScreenShots/ForgetMeNot-CoffeeAI%26PreventOmmission-web.png" alt="ForgetMeNot AI Coffee AI & Prevention Omission"></p>  <p>The concept is:</p><pre><code class="language-text">SIGNAL DETECTED
        ↓
 WHAT COULD BE MISSED?
        ↓
 WHY DOES IT MATTER?
        ↓
 WHAT CAN I DO NOW?
-</code></pre><hr><h1>☕ 7. Coffee Chat AI</h1><h3><strong>Talk to Your Context</strong></h3><p>The Home Screen includes an entry point to the conversational AI experience.</p><p>Users can interact naturally with the application's contextual intelligence.</p><p>Example questions:</p><blockquote><p><strong>"What should I remember today?"</strong></p></blockquote><blockquote><p><strong>"What might I forget?"</strong></p></blockquote><blockquote><p><strong>"What is important right now?"</strong></p></blockquote><blockquote><p><strong>"What should I prepare for?"</strong></p></blockquote><p>The Home architecture identifies this as the <strong>Coffee Chat Agent AI</strong> component.</p><hr><h1>🧩 Home Screen Intelligence Model</h1><p>The Home Screen brings its core components together into one predictive loop:</p><pre><code class="language-text">┌─────────────────────────────┐
+</code></pre><hr><h1>☕ 7. Coffee Chat AI</h1><h3><strong>Talk to Your Context</strong></h3><p>The Home Screen includes an entry point to the conversational AI experience.</p><p>Users can interact naturally with the application's contextual intelligence.</p><p>Example questions:</p><blockquote><p><strong>"What should I remember today?"</strong></p></blockquote><blockquote><p><strong>"What might I forget?"</strong></p></blockquote><blockquote><p><strong>"What is important right now?"</strong></p></blockquote><blockquote><p><strong>"What should I prepare for?"</strong></p></blockquote><p>The Home architecture identifies this as the <strong>Coffee Chat Agent AI</strong> component.</p><hr><h1>🧩 Home Screen Intelligence Model</h1><p>The Home Screen brings its core components together into one predictive loop:</p><pre><code class="language-text">
+
+
+┌─────────────────────────────┐
 │       HOME SCREEN           │
 │     FORGETMENOT AI™         │
 └──────────────┬──────────────┘
