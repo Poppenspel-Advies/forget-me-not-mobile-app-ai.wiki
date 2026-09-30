@@ -50,7 +50,7 @@ The Profile experience is designed to combine **personal identity + contextual m
 
 # 👤 1. User Profile & Profile Image
 
-![ForgetMeNot AI — Profile Image](../assets/forgetmenot-profile-image.png)
+![ForgetMeNot AI — Profile Image](https://github.com/Poppenspel-Advies/forget-me-not-mobile-app-ai/blob/main/artifacts/forgetmenot-ai/assets/images/ForgetMeNotAI-ScreenShots/ForgetMeNot-ProfilePage1-web.png)
 
 The Profile screen provides the user with a personal profile area.
 
@@ -132,7 +132,9 @@ The location information provides the geographical context, while Gemini provide
 
 # 🍽️ Gemini-Powered Restaurant Discovery
 
-![ForgetMeNot AI — Gemini Restaurant Discovery](../assets/forgetmenot-profile-restaurants.png)
+![ForgetMeNot AI — Gemini Restaurant Discovery](https://github.com/Poppenspel-Advies/forget-me-not-mobile-app-ai/blob/main/artifacts/forgetmenot-ai/assets/images/ForgetMeNotAI-ScreenShots/ForgetMeNot-ProfilePage2-web.png) 
+
+![alt](https://github.com/Poppenspel-Advies/forget-me-not-mobile-app-ai/blob/main/artifacts/forgetmenot-ai/assets/images/ForgetMeNotAI-ScreenShots/ForgetMeNot-ProfilePage3-web.png)
 
 Gemini Flash can generate dynamic restaurant suggestions based on the available contextual and location information.
 
@@ -229,7 +231,7 @@ This allows the restaurant-discovery experience to be connected with the user's 
 
 # 🗺️ 3. Dynamic 3-Day Trip Planner
 
-![ForgetMeNot AI — 3-Day Trip Planner](../assets/forgetmenot-trip-planner.png)
+![ForgetMeNot AI — 3-Day Trip Planner](https://github.com/Poppenspel-Advies/forget-me-not-mobile-app-ai/blob/main/artifacts/forgetmenot-ai/assets/images/ForgetMeNotAI-ScreenShots/ForgetMeNot-ProfilePage4-web.png)
 
 The Profile screen also provides a **dynamic 3-day trip planner**.
 
@@ -333,7 +335,7 @@ toward:
 
 # 💬 4. Talk to the Developer Team
 
-![ForgetMeNot AI — Developer Contact & Sign Out](../assets/forgetmenot-profile-contact.png)
+![ForgetMeNot AI — Developer Contact & Sign Out](https://github.com/Poppenspel-Advies/forget-me-not-mobile-app-ai/blob/main/artifacts/forgetmenot-ai/assets/images/ForgetMeNotAI-ScreenShots/ForgetMeNot-ProfilePage5-web.png)
 
 The Profile screen provides a direct communication option for users who want to contact the **ForgetMeNot AI development team**.
 
