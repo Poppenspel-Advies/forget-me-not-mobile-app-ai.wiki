@@ -1,0 +1,1 @@
+![alt](https://github.com/Poppenspel-Advies/forget-me-not-mobile-app-ai/blob/main/artifacts/forgetmenot-ai/assets/images/ForgetMeNotAI-WikiFooterImg.png)
