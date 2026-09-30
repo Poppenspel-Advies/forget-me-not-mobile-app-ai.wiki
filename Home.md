@@ -10,6 +10,10 @@ Traditional reminder systems generally begin with a task entered by the user. Fo
 
 ---
 
+## Cover Image 
+
+![alt](https://github.com/Poppenspel-Advies/forget-me-not-mobile-app-ai/blob/main/artifacts/forgetmenot-ai/assets/images/ForgetMeNotAI_CoverImage.png)
+
 ## THE FORGETMENOT AI™ VISION
 
 ForgetMeNot AI™ combines **multimodal perception, contextual understanding, memory, predictive analytics and proactive preparedness** into one intelligent experience.
@@ -138,6 +142,13 @@ The ForgetMeNot AI™ ecosystem brings together:
 * **Profile & Personal Context**
 
 Together, these components create an environment where information can move from **signal → meaning → prediction → preparation**.
+
+---
+
+## LOGO
+
+
+![alt](https://github.com/Poppenspel-Advies/forget-me-not-mobile-app-ai/blob/main/artifacts/forgetmenot-ai/assets/images/ForgetMeNotAI_Logo.png)
 
 ---
 
